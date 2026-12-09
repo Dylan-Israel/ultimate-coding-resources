@@ -1113,6 +1113,9 @@
         target="blank">Web Developer</a> - The Web Developer extension adds a toolbar button to the browser with various
       web developer tools.
     </li>
+    <li>
+      <a href="https://tivrin.com/extension" target="blank">AI Job Copilot by Tivrin</a> - Browser extension for Chrome, Edge, and Firefox that scores resume-to-JD alignment and autofills applications across 330+ ATS platforms and company career sites.
+    </li>
   </ol>
 </details>
 
